@@ -19,7 +19,7 @@ real simulators/emulators running in Limrun's cloud, not mocks.
   `android-screenshot-and-element-tree`.
 - **Apps and skills**: `list-apps` (pre-installable app assets), `get-agent-skill`
   (step-by-step CLI procedures for builds and anything touching local files, which stay
-  on the [lim CLI](https://docs.limrun.com/docs/agents/cli)).
+  on the [lim CLI](https://docs.limrun.com/agents/setup)).
 
 ## Configure
 
@@ -60,7 +60,7 @@ Ask your agent things like:
 
 ## Links
 
-- Docs: https://docs.limrun.com/docs/agents/remote-mcp
+- Docs: https://docs.limrun.com/agents/remote-mcp
 - Registry listing: `com.limrun/mcp` in the [official MCP registry](https://registry.modelcontextprotocol.io)
 - Agent skills and plugin (Claude Code, Cursor, Codex, Gemini CLI): https://github.com/limrun-inc/skills
 - Support: contact@limrun.com
