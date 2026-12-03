@@ -43,6 +43,8 @@ at [limrun.com](https://limrun.com).
 claude mcp add --transport http limrun https://mcp.limrun.com/mcp
 ```
 
+**Cline** (`cline_mcp_settings.json`): see [llms-install.md](llms-install.md).
+
 Any other MCP client that speaks streamable HTTP works the same way; the server advertises
 its authorization server through standard discovery metadata, so OAuth-capable clients
 find the sign-in flow on their own.
