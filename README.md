@@ -1,3 +1,5 @@
+![Limrun MCP server](https://raw.githubusercontent.com/limrun-inc/mcp/main/.github/cover.png)
+
 # Limrun MCP Server
 
 `https://mcp.limrun.com/mcp` is [Limrun](https://limrun.com)'s remote MCP server. Connect it
