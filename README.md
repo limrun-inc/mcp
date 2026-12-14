@@ -3,9 +3,10 @@
 # Limrun MCP Server
 
 `https://mcp.limrun.com/mcp` is [Limrun](https://limrun.com)'s remote MCP server. Connect it
-once and your agent can create cloud iOS simulators and Android emulators on demand, drive
-them through screenshots and the accessibility tree, and delete them when done. Devices are
-real simulators/emulators running in Limrun's cloud, not mocks.
+once and your agent can create cloud iOS simulators, Android emulators and macOS virtual
+machines on demand, drive them through screenshots, the accessibility tree and shell commands,
+and delete them when done. Devices are real simulators, emulators and virtual machines running
+in Limrun's cloud, not mocks.
 
 > This repository is the listing home for the server. The server is a hosted, remote
 > streamable-HTTP MCP server; there is nothing to install from here.
@@ -13,15 +14,22 @@ real simulators/emulators running in Limrun's cloud, not mocks.
 ## What it does
 
 - **Create and manage devices**: `create-ios-simulator`, `create-android-emulator`,
-  `list-instances`, `get-instance-status`, `delete-instance` (instances also
-  self-terminate on inactivity).
+  `create-macos-instance`, `list-instances`, `get-instance-status`, `delete-instance`
+  (instances also self-terminate on inactivity).
+- **Watch a device**: `stream-device` shows the live, interactive screen of an iOS simulator
+  or Android emulator.
 - **Drive iOS**: `ios-use` (tap, type, scroll, action chains), `ios-app` (list/launch/
   terminate apps), `ios-open-url`, `ios-logs`, `ios-screenshot-and-element-tree`.
 - **Drive Android**: `android-use`, `android-open-url`,
   `android-screenshot-and-element-tree`.
+- **Drive macOS**: `macos-use` (click, type, keys, element, menu and window actions),
+  `macos-run` (shell commands), `macos-app` (list/launch/terminate apps), `macos-open-url`,
+  `macos-logs`, `macos-screenshot`, `macos-element-tree`.
 - **Apps and skills**: `list-apps` (pre-installable app assets), `get-agent-skill`
   (step-by-step CLI procedures for builds and anything touching local files, which stay
   on the [lim CLI](https://docs.limrun.com/agents/setup)).
+- **Support**: `submit-support-request` opens a support ticket for your organization;
+  `submit-feedback` reports a problem with the Limrun tools.
 
 ## Configure
 

@@ -34,6 +34,22 @@ The server also supports OAuth sign-in. In a client that handles MCP OAuth, leav
 A 401 error when Cline connects means the API key is missing or wrong. Once connected, call
 the `list-instances` tool. It returns the organization's running devices, or an empty list.
 
-To try a device, call `create-ios-simulator` or `create-android-emulator`, then
-`ios-screenshot-and-element-tree` or `android-screenshot-and-element-tree` with the returned
-`instanceId`. Call `delete-instance` when done.
+To try a device, call `create-ios-simulator`, `create-android-emulator` or
+`create-macos-instance`, then `ios-screenshot-and-element-tree`,
+`android-screenshot-and-element-tree` or `macos-screenshot` with the returned `instanceId`.
+Call `stream-device` to show the user the live screen of an iOS simulator or Android emulator.
+Call `delete-instance` when done.
+
+## Tools
+
+- Devices: `create-ios-simulator`, `create-android-emulator`, `create-macos-instance`,
+  `list-instances`, `get-instance-status`, `delete-instance`, `stream-device`.
+- iOS: `ios-screenshot-and-element-tree`, `ios-use`, `ios-app`, `ios-open-url`, `ios-logs`.
+- Android: `android-screenshot-and-element-tree`, `android-use`, `android-open-url`.
+- macOS: `macos-screenshot`, `macos-element-tree`, `macos-use`, `macos-run`, `macos-app`,
+  `macos-open-url`, `macos-logs`.
+- Apps and skills: `list-apps`, `get-agent-skill`.
+- Support: `submit-support-request`, `submit-feedback`.
+
+Builds and local files are not on this server. Call `get-agent-skill` for the `lim` CLI steps.
+See https://docs.limrun.com/agents/remote-mcp for each tool.
